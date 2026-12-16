@@ -6,7 +6,7 @@ Robot learning and perception engineer.
 - 🎓 **School:** B.A.Sc. Engineering Science (Robotics), University of Toronto
 - 🏎️ **Before:** Driverless Director at [UofT Formula Racing](https://fsaeutoronto.ca), UTIAS robotics research, embedded dev at Aston Dynamics, backend dev at IBM
 
-<img src="assets/fsae-michigan-2025-dv.jpg" alt="UofT Formula Racing driverless car running autonomously at FSAE EV Michigan 2025" width="700">
+<img src="assets/fsae-michigan-2025-dv.jpg" alt="UofT Formula Racing driverless car running autonomously at FSAE EV Michigan 2025" width="100%">
 
 *Our driverless car running autonomously at FSAE EV Michigan 2025.*
 
